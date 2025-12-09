@@ -1,0 +1,6 @@
+opencv-python
+fer==22.5.1
+pandas==2.3.2
+numpy==1.23.5
+moviepy=1.0.3
+tensorflow==2.10.1
